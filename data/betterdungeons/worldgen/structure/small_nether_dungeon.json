@@ -1,0 +1,31 @@
+{
+  "type": "lithostitched:delegating",
+  "delegate": {
+    "type": "betterdungeons:small_nether_dungeon",
+    "biomes": "#betterdungeons:has_structure/small_nether_dungeon",
+    "step": "underground_structures",
+    "start_pool": "betterdungeons:small_nether_dungeon",
+    "start_jigsaw_name": "betterdungeons:small_nether_dungeon_anchor",
+    "size": 10,
+    "start_height": {
+      "type": "minecraft:uniform",
+      "min_inclusive": {
+        "absolute": 35
+      },
+      "max_inclusive": {
+        "absolute": 100
+      }
+    },
+    "max_distance_from_center": 80,
+    "spawn_overrides": {},
+    "liquid_settings": "ignore_waterlogging"
+  },
+  "spawn_condition": {
+    "type": "lithostitched:height_filter",
+    "range_type": "absolute",
+    "permitted_range": {
+      "min_inclusive": 128,
+      "max_inclusive": 384
+    }
+  }
+}

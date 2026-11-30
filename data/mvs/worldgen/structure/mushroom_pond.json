@@ -1,0 +1,25 @@
+{
+  "type": "lithostitched:delegating",
+  "delegate": {
+    "type": "moogs_structures:moogs_structures_generic_jigsaw_structure",
+    "start_pool": "mvs:nature/mushroom_pond/start_pool",
+    "size": 1,
+    "biomes": "#c:is_overworld",
+    "cannot_spawn_in_liquid": true,
+    "project_start_to_heightmap": "WORLD_SURFACE_WG",
+    "step": "surface_structures",
+    "terrain_adaptation": "beard_thin",
+    "start_height": {
+      "absolute": 0
+    },
+    "spawn_overrides": {}
+  },
+  "spawn_condition": {
+    "type": "lithostitched:height_filter",
+    "range_type": "absolute",
+    "permitted_range": {
+      "min_inclusive": 128,
+      "max_inclusive": 384
+    }
+  }
+}

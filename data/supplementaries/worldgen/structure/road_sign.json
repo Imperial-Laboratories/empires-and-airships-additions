@@ -1,0 +1,21 @@
+{
+  "type": "lithostitched:delegating",
+  "delegate": {
+    "type": "supplementaries:road_sign",
+    "biomes": "#supplementaries:has_road_signs",
+    "terrain_adaptation": "beard_thin",
+    "step": "strongholds",
+    "spawn_overrides": {},
+    "start_pool": "supplementaries:road_sign/start_pool",
+    "min_y": 40,
+    "max_y": 105
+  },
+  "spawn_condition": {
+    "type": "lithostitched:height_filter",
+    "range_type": "absolute",
+    "permitted_range": {
+      "min_inclusive": 128,
+      "max_inclusive": 384
+    }
+  }
+}
